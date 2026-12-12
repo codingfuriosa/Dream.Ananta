@@ -98,7 +98,7 @@
     // The CRM keeps Indian numbers as 10 digits; other countries keep their full code.
     var digits=values.mobile.replace(/\D/g,'');
     var contact=values.mobile.indexOf('+91')===0?digits.slice(-10):digits;
-    var intentLabel={site_visit:'Site Visit Form',brochure:'Brochure Form',floor_plans:'Floor Plans Form'}[form.dataset.intent]||'Website Form';
+    var intentLabel={site_visit:'Site Visit Form',brochure:'Brochure Form',floor_plans:'Floor Plans Form',emi_offer:'EMI Offer Form'}[form.dataset.intent]||'Website Form';
     var remarks=[intentLabel,selected?selected.dataset.v:null].filter(Boolean).join(' | ');
     // Form-encoded (not JSON) so the browser sends it straight away, with no CORS preflight.
     var body=new URLSearchParams(Object.assign({},tracking,{apikey:config.apikey,project:config.project,name:values.name,contact:contact,email:values.email,remarks:remarks,utm_form_name:intentLabel}));
