@@ -112,10 +112,12 @@
   .offer-flag{letter-spacing:.2em;padding:8px 14px;margin-bottom:16px}
   .offer-headline .offer-cta .btn{width:100%;justify-content:center;text-align:center}
   .emi-split{grid-template-columns:1fr}
-  .offer-final{padding:56px 0}
+  .offer-final{padding:34px 0 36px}
+  .offer-final h2{font-size:26px;line-height:1.2}
+  .offer-final p{margin-top:8px;font-size:13px}
   .offer-final .container{display:block}
-  .offer-final .btn{margin-top:26px}
+  .offer-final .btn{margin-top:18px}
 }
 
 /* the form heading carries the offer figure */
-.enquiry-form h3 .star{font-size:.5em;vertical-align:.5em;color:var(--gold-deep)}
+.enquiry-form h3 .star,.enquiry-form .fsub .star{font-size:.6em;vertical-align:.45em;color:var(--gold-deep)}
