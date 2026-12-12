@@ -64,7 +64,6 @@
 .emi-out{font-family:var(--serif);font-size:clamp(44px,5vw,64px);line-height:1;color:var(--white)}
 .emi-out small{font:500 11px/1 var(--sans);letter-spacing:.24em;margin-left:10px;color:var(--champagne)}
 .emi-out .star{font-size:.38em;vertical-align:.7em;color:var(--champagne)}
-.emi-calc-inputs{display:flex;flex-direction:column;justify-content:center}
 .emi-split{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:28px;background:#ffffff26;border:1px solid #ffffff26}
 .emi-split>div{display:flex;flex-direction:column;gap:10px;padding:18px 22px;background:#0c102066}
 .emi-split span{font:500 10px/1.6 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--on-dark-muted)}
