@@ -116,3 +116,6 @@
   .offer-final .container{display:block}
   .offer-final .btn{margin-top:26px}
 }
+
+/* the form heading carries the offer figure */
+.enquiry-form h3 .star{font-size:.5em;vertical-align:.5em;color:var(--gold-deep)}
