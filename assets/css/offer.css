@@ -116,6 +116,3 @@
   .offer-final .container{display:block}
   .offer-final .btn{margin-top:26px}
 }
-
-/* Offer form: the form takes the wider column; the copy beside it sits in a narrower one and wraps */
-@media (min-width:1001px){.visit-grid{grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:64px}.visit .visit-grid>div:first-child{max-width:34ch}.visit .visit-grid>div:first-child .body-copy{max-width:none}}
